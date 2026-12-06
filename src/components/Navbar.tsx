@@ -8,7 +8,6 @@ import {
   FileSpreadsheet,
   Globe,
   HelpCircle,
-  Landmark,
   LayoutDashboard,
   LogOut,
   Plus,
@@ -89,13 +88,11 @@ export const Navbar: React.FC<NavbarProps> = ({
             onClick={onBrandClick}
             className="flex items-center gap-3 text-left focus:outline-none"
           >
-            <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-gradient-to-br from-blue-600 to-indigo-700 text-white shadow-sm shadow-blue-600/20">
-              <img
+            <img
               src="/logo.png"
               alt="LiteKai AR"
-              className="w-10 h-10 rounded-xl object-cover"
+              className="h-10 w-10 rounded-xl object-cover shadow-sm shadow-blue-600/20"
             />
-            </div>
             <div>
               <div className="flex items-center gap-2">
                 <h1 className="text-base font-extrabold tracking-tight text-slate-900 sm:text-lg">
