@@ -90,7 +90,11 @@ export const Navbar: React.FC<NavbarProps> = ({
             className="flex items-center gap-3 text-left focus:outline-none"
           >
             <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-gradient-to-br from-blue-600 to-indigo-700 text-white shadow-sm shadow-blue-600/20">
-              <Landmark className="h-5 w-5" />
+              <img
+              src="/logo.png"
+              alt="LiteKai AR"
+              className="w-10 h-10 rounded-xl object-cover"
+            />
             </div>
             <div>
               <div className="flex items-center gap-2">
