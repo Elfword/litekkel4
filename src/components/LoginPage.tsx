@@ -6,7 +6,6 @@ import {
   FileSearch,
   Globe,
   KeyRound,
-  Landmark,
   Lock,
   ShieldCheck,
   User,
@@ -62,8 +61,12 @@ export const LoginPage: React.FC<LoginPageProps> = ({
       {/* Top Bar */}
       <header className="flex w-full items-center justify-between px-6 py-4">
         <div className="flex items-center gap-3">
-          <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-gradient-to-br from-blue-600 to-indigo-700 text-white shadow-sm shadow-blue-600/20">
-            <Landmark className="h-5 w-5" />
+          <div className="h-10 w-10 overflow-hidden rounded-xl shadow-sm shadow-blue-600/20">
+            <img
+              src="/logo.png"
+              alt="LiteKai AR"
+              className="h-full w-full scale-125 object-cover"
+            />
           </div>
           <div>
             <div className="flex items-center gap-2">
