@@ -88,11 +88,13 @@ export const Navbar: React.FC<NavbarProps> = ({
             onClick={onBrandClick}
             className="flex items-center gap-3 text-left focus:outline-none"
           >
-            <img
-              src="/logo.png"
-              alt="LiteKai AR"
-              className="h-10 w-10 rounded-xl object-cover shadow-sm shadow-blue-600/20"
-            />
+            <div className="h-10 w-10 overflow-hidden rounded-xl shadow-sm shadow-blue-600/20">
+  <img
+    src="/logo.png"
+    alt="LiteKai AR"
+    className="h-full w-full scale-125 object-cover"
+  />
+</div>
             <div>
               <div className="flex items-center gap-2">
                 <h1 className="text-base font-extrabold tracking-tight text-slate-900 sm:text-lg">
